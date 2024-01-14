@@ -1,5 +1,5 @@
 #
-# Copyright (C) 2021 The cherishOS Project
+# Copyright (C) 2021 The lineageOS Project
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -36,14 +36,13 @@ TARGET_BOOTANIMATION_HALF_RES := true
 TARGET_SCREEN_HEIGHT := 3040
 TARGET_SCREEN_WIDTH := 1440
 
-# Cherish
-CHERISH_MAINTAINER := FrEeRuNnEr4EvEr
-CHERISH_CHIPSET := exynos9825
-CHERISH_BATTERY := 4300mAh
-CHERISH_DISPLAY := 1440x3040
+# MATRIXX
+MATRIXX_CHIPSET := exynos9825
+MATRIXX_BATTERY := 3500mAh
+MATRIXX_DISPLAY := 1080x2280
 
-## Inherit some common cherish stuff
-$(call inherit-product, vendor/cherish/config/common_full_phone.mk)
+## Inherit some common lineage stuff
+$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 MATRIXX_BUILD_TYPE := Official
 MATRIXX_MAINTAINER := FrEeRuNnEr4EvEr
@@ -52,7 +51,7 @@ MATRIXX_BATTERY := 3500mah
 MATRIXX_DISPLAY := 1080x2280
 
 ## Device identifier, this must come after all inclusions
-PRODUCT_NAME := cherish_d2x
+PRODUCT_NAME := lineage_d2x
 PRODUCT_DEVICE := d2x
 PRODUCT_BRAND := samsung
 PRODUCT_MODEL := SM-N976B
